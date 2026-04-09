@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HeartVision | AI-Powered Heart Care & Wellness</title>
+    <meta name="description" content="Track your heart rate, BMI, and wellness with HeartVision. Experience personalized health insights with our AI Assistant.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Force Mobile Menu Styles */
+        @media (max-width: 992px) {
+            .menu-toggle {
+                display: flex !important;
+                flex-direction: column;
+                gap: 5px;
+                cursor: pointer;
+            }
+            .menu-toggle .bar {
+                width: 25px;
+                height: 3px;
+                background-color: white;
+                border-radius: 5px;
+            }
+            .nav-links {
+                display: none !important;
+                position: fixed !important;
+                right: 0;
+                top: 0;
+                width: 100%;
+                height: 100vh;
+                background: #151921 !important;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                z-index: 100;
+                gap: 40px;
+                transform: translateX(100%);
+                transition: transform 0.3s ease;
+            }
+            .nav-links.nav-active {
+                display: flex !important;
+                transform: translateX(0);
+            }
+            .hero-content h1 { font-size: 36px !important; line-height: 1.2; }
+            .hero-cta { flex-direction: column; gap: 15px; }
+            #main-mockup { max-width: 280px !important; }
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="HeartVision Logo" id="nav-logo">
+                <span>HeartVision</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#ai-assistant">AI Assistant</a></li>
+                <li><a href="#download" class="btn-primary">Download</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Smart Heart Care <br><span class="gradient-text">Powered by AI</span></h1>
+                <p>Real-time monitoring, personalized insights, and a dedicated AI health assistant. HeartVision helps you stay ahead of your health, every single day.</p>
+                <div class="hero-cta reveal">
+                    <a href="#download" class="btn-large">Get Started Free</a>
+                    <a href="#features" class="btn-outline">See Features</a>
+                </div>
+            </div>
+            <div class="hero-image reveal">
+                <img src="hero_mockup.png" alt="HeartVision App Mockup" id="main-mockup">
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title reveal">Everything for your <span class="gradient-text">Wellbeing</span></h2>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="icon-box red">❤️</div>
+                    <h3>Heart Rate Monitoring</h3>
+                    <p>Instant pulse detection using your smartphone's camera. Accuracy meets simplicity.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="icon-box orange">📊</div>
+                    <h3>BMI & Weight Tracker</h3>
+                    <p>Maintain your ideal weight with smart BMI calculations and progress tracking.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="icon-box blue">🧠</div>
+                    <h3>Mood & Wellness</h3>
+                    <p>Log your daily emotional states and discover patterns between mood and physical health.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="icon-box green">✨</div>
+                    <h3>AI Health Assistant</h3>
+                    <p>Get personalized health reports and answers to your wellness questions in seconds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ai-assistant" class="ai-highlight">
+        <div class="container">
+            <div class="ai-content reveal">
+                <span class="badge">Advanced Tech</span>
+                <h2>Meet your personal <br><span class="gradient-text-ai">Health Companion</span></h2>
+                <p>Our AI Assistant analyzes your health data to provide actionable insights. Whether it's interpreting heart rate trends or suggesting wellness routines, HeartVision is always there.</p>
+                <ul class="ai-bullets">
+                    <li>24/7 Health Support</li>
+                    <li>Data-Driven Insights</li>
+                    <li>Smarter Health Planning</li>
+                </ul>
+            </div>
+            <div class="ai-visual reveal">
+                <!-- Visual representation of AI context could go here or additional icon/graphic -->
+                 <div class="glass-card ai-chat-preview">
+                    <div class="chat-bubble">How is my heart health today?</div>
+                    <div class="chat-bubble reply">Your average heart rate is 72 BPM, which is within the optimal range. Keep it up!</div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="download" class="call-to-action">
+        <div class="container reveal">
+            <h2>Ready to transform your health?</h2>
+            <p>Join thousands of users who trust HeartVision for their daily wellness journey.</p>
+            <div class="download-buttons">
+                <button class="store-btn">Download for Android</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="logo">
+                        <img src="logo.png" alt="Logo">
+                        <span>HeartVision</span>
+                    </div>
+                    <p>Your vision for a healthier life.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">AI Assistant</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Stay Connected</h4>
+                    <div class="social-icons">
+                        <!-- Icons placeholder -->
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 HeartVision. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
